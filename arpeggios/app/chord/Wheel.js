@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["jquery", "data/Colors", "chord.scss", "chord/Positions", "tinycolor2"], 
+define(["jquery", "data/Colors", "chord.css", "chord/Positions", "tinycolor2"], 
 	function ($, Colors, chordStyle, Positions, TinyColor) {
 
 	/**

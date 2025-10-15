@@ -1,0 +1,21 @@
+#ChordLabel {
+  position: relative;
+  left: 0px;
+  top: 0px;
+  height: 45%;
+}
+#ChordLabel #Text {
+  position: absolute;
+  text-align: center;
+  width: 100%;
+  top: 50%;
+  margin-top: -12.5px;
+  height: 25px;
+  font-size: 25px;
+  line-height: 25px;
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  color: rgb(102, 102, 102);
+}
+
+/*# sourceMappingURL=chordlabel.css.map */

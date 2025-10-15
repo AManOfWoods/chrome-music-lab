@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["jquery", "sound.scss", "sound/Metronome"], function ($, soundStyle, Metronome) {
+define(["jquery", "sound.css", "sound/Metronome"], function ($, soundStyle, Metronome) {
 
 	var pianoHarp = $("<div>", {
 		"id" : "PianoHarp",

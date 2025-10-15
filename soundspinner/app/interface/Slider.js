@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["slider.scss"], function (mainStyle) {
+define(["slider.css"], function (mainStyle) {
 
 	var Slider = function(container, min, max, initialValue){
 

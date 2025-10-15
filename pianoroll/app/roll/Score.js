@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["roll/Note", "interval-tree-1d", "style/roll.scss"], 
+define(["roll/Note", "interval-tree-1d", "style/roll.css"], 
 function (Note, createIntervalTree, rollStyle) {
 	
 	/**

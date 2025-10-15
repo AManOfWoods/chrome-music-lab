@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-require(['domready', 'style/main.scss', 'grid/Grid', 'interface/Bottom', 'sound/Sequencer', 
+require(['domready', 'style/main.css', 'grid/Grid', 'interface/Bottom', 'sound/Sequencer', 
 	'Tone/core/Transport', 'sound/Player', 'StartAudioContext'],
 function(domReady, mainStyle, Grid, Bottom, Sequencer, Transport, Player, StartAudioContext) {
 	domReady(function() {

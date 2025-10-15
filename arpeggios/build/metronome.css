@@ -1,0 +1,143 @@
+#Metronome {
+  background-color: white;
+  z-index: 100;
+  position: absolute;
+  width: 100%;
+  height: calc(100% - 200px);
+  top: 0px;
+  transform: translate(0px, 200%);
+  left: 0px;
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.2s ease-out;
+}
+@media (max-height: 500px) {
+  #Metronome {
+    height: calc(100% - 160px);
+  }
+}
+#Metronome #Checkbox {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 120px;
+  height: 120px;
+  margin-left: -60px;
+  margin-top: -60px;
+  background-image: url(../images/icon_check_grey.png);
+  background-size: 100% 100%;
+}
+#Metronome #Checkbox:active {
+  background-image: url(../images/icon_check_white.png);
+  background-color: rgb(75, 178, 80);
+}
+#Metronome #MetroWheel {
+  height: auto;
+  width: 300px;
+  margin-left: -150px;
+  margin-top: -150px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+}
+#Metronome #MetroWheel input {
+  bottom: 30px;
+  font-size: 18px !important;
+  height: auto !important;
+}
+@media (max-width: 360px) {
+  #Metronome #MetroWheel {
+    width: 250px;
+    margin-left: -125px;
+    margin-top: -125px;
+  }
+  #Metronome #MetroWheel #WheelHandle {
+    width: 50px;
+    margin-left: -25px;
+    height: 50px;
+    margin-top: -25px;
+  }
+}
+#Metronome #MetroWheel #WheelHandle {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 60px;
+  margin-left: -30px;
+  height: 60px;
+  margin-top: -30px;
+  background-color: white;
+  pointer-events: none;
+  z-index: 100;
+  cursor: pointer;
+}
+#Metronome #MetroWheel #Blinky {
+  position: absolute;
+  width: 40%;
+  height: 40%;
+  pointer-events: none;
+  background-color: #ffb729;
+  border-radius: 50%;
+  left: 30%;
+  top: 30%;
+  opacity: 0;
+}
+#Metronome #MetroWheel .Icon {
+  position: absolute;
+  top: 80%;
+  height: 45px;
+  width: 45px;
+  background-size: auto 100%;
+  background-position: center center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+  font-size: 90px;
+  line-height: 45px;
+  color: rgb(100, 100, 100);
+  text-align: right;
+}
+@media (max-height: 500px) {
+  #Metronome #MetroWheel .Icon {
+    height: 30px;
+    width: 30px;
+    font-size: 60px;
+    line-height: 30px;
+  }
+}
+@media (max-width: 360px) {
+  #Metronome #MetroWheel .Icon {
+    height: 30px;
+    width: 30px;
+    font-size: 60px;
+    line-height: 30px;
+  }
+}
+#Metronome #MetroWheel #Rabbit {
+  right: 10px;
+}
+#Metronome #MetroWheel #Turtle {
+  left: -40px;
+}
+@media (max-height: 500px) {
+  #Metronome #MetroWheel #Turtle {
+    left: -20px;
+  }
+}
+@media (max-width: 360px) {
+  #Metronome #MetroWheel #Turtle {
+    left: -20px;
+  }
+}
+
+#Metronome.Visible {
+  opacity: 1;
+  pointer-events: initial;
+  transform: translate(0px, 202px);
+}
+@media (max-height: 500px) {
+  #Metronome.Visible {
+    transform: translate(0px, 162px);
+  }
+}
+
+/*# sourceMappingURL=metronome.css.map */

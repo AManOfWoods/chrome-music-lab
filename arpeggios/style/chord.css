@@ -1,0 +1,105 @@
+#Chord {
+  position: fixed;
+  left: 0px;
+  right: 0px;
+  top: 200px;
+  bottom: 0px;
+  z-index: 0;
+  height: calc(100% - 200px);
+  width: 100%;
+  min-width: 300px;
+  min-height: 300px;
+}
+@media (max-height: 500px) {
+  #Chord {
+    top: 160px;
+    height: calc(100% - 160px);
+  }
+}
+#Chord .Slice {
+  cursor: pointer;
+}
+#Chord #Wheel {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+}
+#Chord #Wheel #Canvas, #Chord #Wheel #Letters, #Chord #Wheel #Interaction {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+}
+#Chord #Wheel #Interaction {
+  border-radius: 50%;
+  cursor: pointer;
+}
+#Chord #Wheel #Letters .Letter {
+  -webkit-touch-callout: none;
+  user-select: none;
+  pointer-events: none;
+  color: white;
+  font-family: "Quicksand";
+  font-weight: 700;
+  position: absolute;
+  text-align: center;
+  transform: translate(-50%, -50%);
+}
+#Chord #Wheel #Letters .Letter span {
+  font-size: 0.5em;
+  vertical-align: text-top;
+}
+#Chord #Wheel #Letters .Major {
+  font-size: 20px;
+  text-transform: uppercase;
+}
+@media (max-width: 360px) {
+  #Chord #Wheel #Letters .Major {
+    font-size: 18px;
+  }
+}
+@media (min-width: 1440px) {
+  #Chord #Wheel #Letters .Major {
+    font-size: 2.5em;
+  }
+}
+#Chord #Wheel #Letters .Minor {
+  font-size: 18px;
+  text-transform: lowercase;
+}
+@media (max-width: 360px) {
+  #Chord #Wheel #Letters .Minor {
+    font-size: 16px;
+  }
+}
+@media (min-width: 1440px) {
+  #Chord #Wheel #Letters .Minor {
+    font-size: 2em;
+  }
+}
+#Chord #PlayButton {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 80px;
+  height: 80px;
+  margin-left: -40px;
+  margin-top: -40px;
+  font-size: 80px;
+  line-height: 80px;
+  background-color: white;
+  color: rgb(100, 100, 100);
+}
+@media (max-width: 360px) {
+  #Chord #PlayButton {
+    width: 64px;
+    height: 64px;
+    margin-left: -32px;
+    margin-top: -32px;
+    font-size: 64px;
+    line-height: 64px;
+  }
+}
+
+/*# sourceMappingURL=chord.css.map */

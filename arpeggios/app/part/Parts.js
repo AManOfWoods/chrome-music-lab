@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["jquery", "data/Parts", "part/Part", "part.scss", "data/Notes",
+define(["jquery", "data/Parts", "part/Part", "part.css", "data/Notes",
  "Tone/core/Transport", "part/SnapScroll", "part/TimelineIndicator"], 
 	function ($, PartsData, Part, partStyle, Notes, Transport, SnapScroll, 
 		TimelineIndicator) {

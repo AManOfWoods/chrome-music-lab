@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-require(["domready", "main.scss", "interface/Piano", "sound/Arp",
+require(["domready", "main.css", "interface/Piano", "sound/Arp",
 	"interface/Toggle", "StartiOS", "Translation"], 
 	function(domready, mainStyle, Piano, Arp, Toggle, StartiOS, Translation){
 

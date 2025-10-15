@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["jquery", "loading.scss"], function ($, loadingStyle) {
+define(["jquery", "loading.css"], function ($, loadingStyle) {
 
 	var loading = $("<div>", {
 		"id" : "Loading",

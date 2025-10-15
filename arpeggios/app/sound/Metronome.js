@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["jquery", "metronome.scss", "jquery-knob", "Tone/core/Transport", "Tone/event/Part", "Tone/instrument/MembraneSynth"], 
+define(["jquery", "metronome.css", "jquery-knob", "Tone/core/Transport", "Tone/event/Part", "Tone/instrument/MembraneSynth"], 
 	function ($, metroStyle, jqueryKnob, Transport, Part, MembraneSynth) {
 
 	var metronome = $("<div>", {

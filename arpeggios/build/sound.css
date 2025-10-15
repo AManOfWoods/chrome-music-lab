@@ -1,0 +1,15 @@
+#PianoHarp {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  z-index: 3;
+}
+
+#MetronomeButton {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  z-index: 3;
+}
+
+/*# sourceMappingURL=sound.css.map */

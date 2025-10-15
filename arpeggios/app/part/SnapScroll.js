@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["jquery", "slick-carousel", "slick-carousel/slick/slick.scss"], function ($, slickCarousel, slickStyle) {
+define(["jquery", "slick-carousel", "slick-carousel/slick/slick.css"], function ($, slickCarousel, slickStyle) {
 
 	var SnapScroll = function(container, change, init){
 		$(container).slick({

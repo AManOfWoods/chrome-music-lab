@@ -1,0 +1,9 @@
+#ToggleContainer {
+  margin-top: 20vh;
+  position: relative;
+}
+#ToggleContainer .Label {
+  font-weight: 400;
+}
+
+/*# sourceMappingURL=toggle.css.map */

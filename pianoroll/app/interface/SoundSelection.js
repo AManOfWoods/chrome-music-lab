@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["style/interface.scss"], function (interfaceStyle) {
+define(["style/interface.css"], function (interfaceStyle) {
 
 	var SoundSelection = function(container){
 

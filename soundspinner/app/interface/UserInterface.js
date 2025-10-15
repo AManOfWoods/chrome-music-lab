@@ -26,7 +26,7 @@
 // StopRecord
 var MathUtils = require('util/MathUtils');
 var $ = require('jquery');
-var controlsStyle = require('controls.scss');
+var controlsStyle = require('controls.css');
 var Slider = require('interface/Slider');
 var OrientationChange = require('interface/Orientation');
 

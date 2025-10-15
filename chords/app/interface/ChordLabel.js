@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["chordlabel.scss", "Translation"], function (labelStyle, Translate) {
+define(["chordlabel.css", "Translation"], function (labelStyle, Translate) {
 
 	var ChordLabel = function(container){
 

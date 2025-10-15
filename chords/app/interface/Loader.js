@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["style/loading.scss"], function (loadingStyle) {
+define(["style/loading.css"], function (loadingStyle) {
 
 	var loading = document.createElement("DIV");
 	loading.id = "Loading";

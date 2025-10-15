@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["chord.scss", "jquery", "chord/Wheel", "chord/Letters", 
+define(["chord.css", "jquery", "chord/Wheel", "chord/Letters", 
 	"chord/Interface", "sound/Sound", "part/Parts", "data/Notes", 
 	"Tone/core/Transport", "part/PlayButton"], 
 	function (chordStyle, $, ChordWheel, ChordLetters, ChordInteractions, 

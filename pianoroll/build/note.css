@@ -1,0 +1,93 @@
+.Note {
+  position: absolute;
+  background-color: black;
+  width: 100px;
+  height: 12px;
+  display: none;
+  opacity: 0;
+}
+
+/**
+ *  Trigger the attack and release
+ */
+.Note.Trigger {
+  transition: none;
+  background-color: rgba(0, 0, 0, 0.75) !important;
+}
+
+.Note.OnScreen {
+  display: block;
+}
+
+/**
+ *  all the note colors
+ */
+.Note.C {
+  background-color: #4e61d8;
+}
+
+.Note.Cs {
+  background-color: #8064c6;
+}
+
+.Note.D {
+  background-color: #a542b1;
+}
+
+.Note.Ds {
+  background-color: #ed3883;
+}
+
+.Note.Db {
+  background-color: #8064c6;
+}
+
+.Note.E {
+  background-color: #f75839;
+}
+
+.Note.Eb {
+  background-color: #ed3883;
+}
+
+.Note.F {
+  background-color: #f7943d;
+}
+
+.Note.Fs {
+  background-color: #f6be37;
+}
+
+.Note.G {
+  background-color: #d1c12e;
+}
+
+.Note.Gs {
+  background-color: #95c631;
+}
+
+.Note.Gb {
+  background-color: #f6be37;
+}
+
+.Note.A {
+  background-color: #4bb250;
+}
+
+.Note.As {
+  background-color: #45b5a1;
+}
+
+.Note.Ab {
+  background-color: #95c631;
+}
+
+.Note.B {
+  background-color: #4598b6;
+}
+
+.Note.Bb {
+  background-color: #45b5a1;
+}
+
+/*# sourceMappingURL=note.css.map */

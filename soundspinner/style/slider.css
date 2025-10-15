@@ -1,0 +1,67 @@
+#SpeedSlider {
+  position: absolute;
+  appearance: none;
+  width: calc(100% - 60px);
+  max-width: 450px;
+  left: 50%;
+  transform: translate(-50%, 0px);
+  margin: 0.5rem 0;
+  outline: none;
+  bottom: 12%;
+}
+#SpeedSlider #Rail {
+  background: #E0E0E0;
+  height: 8px;
+  width: 100%;
+  left: 0px;
+  position: absolute;
+  top: 25px;
+  margin-top: -4px;
+  pointer-events: none;
+  border-radius: 4px;
+}
+#SpeedSlider #Rail #Dot {
+  position: absolute;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  top: 0px;
+  margin-left: -4px;
+  background-color: #757575;
+  border-radius: 50%;
+  opacity: 0.2;
+}
+#SpeedSlider #Handle {
+  position: absolute;
+  top: 0px;
+  left: 50%;
+  border-radius: 25px;
+  width: 50px;
+  height: 50px;
+  background-color: white;
+  background-image: url(../images/arrows_grey.png);
+  background-size: 100% 100%;
+  pointer-events: none;
+  box-shadow: 0.1rem 0.1rem 1rem 0.1rem rgba(0, 0, 0, 0.2);
+}
+#SpeedSlider #Handle:active:hover {
+  background-color: #FFB729;
+  background-image: url(../images/arrows_white.png);
+}
+#SpeedSlider #Range {
+  width: 100%;
+  margin: 0px;
+  height: 50px;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  opacity: 0;
+  cursor: ew-resize;
+}
+#SpeedSlider #Range::-webkit-slider-thumb {
+  appearance: none;
+  width: 50px;
+  height: 50px;
+}
+
+/*# sourceMappingURL=slider.css.map */

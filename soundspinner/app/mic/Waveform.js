@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["jquery", "waveform.scss", "util/MathUtils", "tween.js", "mic/Amplitude"], 
+define(["jquery", "waveform.css", "util/MathUtils", "tween.js", "mic/Amplitude"], 
 function ($, waveformStyle, MathUtils, TWEEN, Amplitude) {
 
 	var Waveform = function(container, recorder){

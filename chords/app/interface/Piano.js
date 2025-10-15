@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["keyboard/Piano", "piano.scss", "teoria", "Tone/core/Tone"], 
+define(["keyboard/Piano", "piano.css", "teoria", "Tone/core/Tone"], 
 function (PianoComp, pianoStyle, teoria, Tone) {
 
 	

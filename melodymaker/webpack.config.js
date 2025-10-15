@@ -40,6 +40,10 @@ module.exports = {
 		loaders: [
 			{
 				test: /\.scss$/,
+			},
+			{
+				test: /\.css$/,
+				loader: "style!css!autoprefixer"
 				loader: "style!css!autoprefixer-loader!sass"
 			},
 			{

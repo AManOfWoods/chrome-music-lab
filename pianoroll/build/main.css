@@ -1,0 +1,156 @@
+@font-face {
+  font-family: "icons";
+  src: url("https://gweb-musiclab-site.appspot.com/static/fonts/icons/icons.eot");
+  src: url("https://gweb-musiclab-site.appspot.com/static/fonts/icons/icons.eot?#iefix") format("eot"), url("https://gweb-musiclab-site.appspot.com/static/fonts/icons/icons.woff") format("woff"), url("https://gweb-musiclab-site.appspot.com/static/fonts/icons/icons.ttf") format("truetype"), url("https://gweb-musiclab-site.appspot.com/static/fonts/icons/icons.svg#icons") format("svg");
+}
+.icon-svg_wine_glass:before, .icon-svg_wave_form:before, .icon-svg_twitter:before, .icon-svg_slow_man:before, .icon-svg_rotate_phone:before, .icon-svg_right_arrow:before, .icon-svg_record:before, .icon-svg_play:before, .icon-svg_piano:before, .icon-svg_pause:before, .icon-svg_no_record:before, .icon-svg_metronome:before, .icon-svg_man:before, .icon-svg_left_arrow:before, .icon-svg_horn:before, .icon-svg_harp:before, .icon-svg_hand:before, .icon-svg_hamburger_menu:before, .icon-svg_gplus:before, .icon-svg_go_arrow:before, .icon-svg_frowny_face:before, .icon-svg_flute:before, .icon-svg_fast_man:before, .icon-svg_facebook:before, .icon-svg_computer:before, .icon-svg_close-button:before, .icon-svg_bird:before, .icon-svg_back_arrow:before, .icon-svg_808:before {
+  font-family: "icons";
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-style: normal;
+  font-variant: normal;
+  font-weight: normal;
+  text-decoration: none;
+  text-transform: none;
+}
+
+.icon-svg_808:before {
+  content: "\e001";
+}
+
+.icon-svg_back_arrow:before {
+  content: "\e002";
+}
+
+.icon-svg_bird:before {
+  content: "\e003";
+}
+
+.icon-svg_close-button:before {
+  content: "\e004";
+}
+
+.icon-svg_computer:before {
+  content: "\e005";
+}
+
+.icon-svg_facebook:before {
+  content: "\e006";
+}
+
+.icon-svg_fast_man:before {
+  content: "\e007";
+}
+
+.icon-svg_flute:before {
+  content: "\e008";
+}
+
+.icon-svg_frowny_face:before {
+  content: "\e009";
+}
+
+.icon-svg_go_arrow:before {
+  content: "\e00a";
+}
+
+.icon-svg_gplus:before {
+  content: "\e00b";
+}
+
+.icon-svg_hamburger_menu:before {
+  content: "\e00c";
+}
+
+.icon-svg_hand:before {
+  content: "\e00d";
+}
+
+.icon-svg_harp:before {
+  content: "\e00e";
+}
+
+.icon-svg_horn:before {
+  content: "\e00f";
+}
+
+.icon-svg_left_arrow:before {
+  content: "\e010";
+}
+
+.icon-svg_man:before {
+  content: "\e011";
+}
+
+.icon-svg_metronome:before {
+  content: "\e012";
+}
+
+.icon-svg_no_record:before {
+  content: "\e013";
+}
+
+.icon-svg_pause:before {
+  content: "\e014";
+}
+
+.icon-svg_piano:before {
+  content: "\e015";
+}
+
+.icon-svg_play:before {
+  content: "\e016";
+}
+
+.icon-svg_record:before {
+  content: "\e017";
+}
+
+.icon-svg_right_arrow:before {
+  content: "\e018";
+}
+
+.icon-svg_rotate_phone:before {
+  content: "\e019";
+}
+
+.icon-svg_slow_man:before {
+  content: "\e01a";
+}
+
+.icon-svg_twitter:before {
+  content: "\e01b";
+}
+
+.icon-svg_wave_form:before {
+  content: "\e01c";
+}
+
+.icon-svg_wine_glass:before {
+  content: "\e01d";
+}
+
+html, body {
+  position: fixed;
+  overflow: hidden;
+  margin: 0px;
+  width: 100%;
+  height: 100%;
+  /* font-family: "Roboto";
+  font-size: 24px;
+  font-weight: 300; */
+  -webkit-touch-callout: none;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+#iOSTap {
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  width: 100%;
+  height: 100%;
+  z-index: 10000;
+  background-color: white;
+}
+
+/*# sourceMappingURL=main.css.map */

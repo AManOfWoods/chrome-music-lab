@@ -14,7 +14,7 @@
  * limitations under the License.
  */
 
-define(["mic.scss", "./Recorder", "./Waveform", "Tone/instrument/SimpleSynth"], 
+define(["mic.css", "./Recorder", "./Waveform", "Tone/instrument/SimpleSynth"], 
 	function (micStyle, Recorder, Waveform, SimpleSynth) {
 
 	var MicOverlay = function(container, meterButton){

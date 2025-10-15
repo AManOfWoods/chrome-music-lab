@@ -42,6 +42,10 @@ module.exports = {
 				loader: "style!css!autoprefixer!sass"
 			},
 			{
+				test: /\.css$/,
+				loader: "style!css!autoprefixer"
+			},
+			{
 				test: /\.json$/,
 				loader: "json-loader"
 			},

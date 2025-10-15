@@ -1,0 +1,60 @@
+#WaveDisplay {
+  width: 100%;
+  height: 88%;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: 1;
+}
+
+@keyframes AnimateIn {
+  0% {
+    top: -95px;
+    transform: scale(0.5);
+  }
+  60% {
+    top: 55%;
+    transform: scale(0.5);
+  }
+  80% {
+    top: 50%;
+    transform: scale(0.5);
+  }
+  100% {
+    top: 50%;
+    transform: scale(1);
+  }
+}
+#RecordButton {
+  z-index: 10;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  height: 95px;
+  width: 95px;
+  font-size: 95px;
+  margin-left: -47.5px;
+  margin-top: -47.5px;
+  background-color: white;
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0.1rem 0.1rem 1rem 0.1rem rgba(0, 0, 0, 0.2);
+  transition: transform 0.1s;
+  color: #616161;
+}
+#RecordButton:before {
+  top: -4px;
+  position: absolute;
+}
+#RecordButton.disabled {
+  color: #EEEEEE;
+}
+#RecordButton.recording {
+  background-color: rgb(219, 68, 55);
+  color: white;
+}
+#RecordButton:active {
+  transform: scale(1.1);
+}
+
+/*# sourceMappingURL=controls.css.map */

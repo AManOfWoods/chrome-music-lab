@@ -1,0 +1,51 @@
+/** 
+ *  SIZING
+ */
+#RollContainer {
+  position: absolute;
+  width: 100%;
+  height: calc(100% - 120px);
+  left: 0px;
+  top: 0px;
+  overflow: hidden;
+}
+#RollContainer #ScrollContainer {
+  height: calc(100% + 25px);
+  width: 100%;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  overflow-y: hidden;
+  overflow-x: scroll;
+}
+#RollContainer #ScrollContainer #PianoRoll {
+  display: inline;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0px;
+  left: 0px;
+  z-index: 1;
+  background-color: transparent;
+}
+#RollContainer #TriggerLine {
+  position: absolute;
+  left: calc(50% - 1.5px);
+  height: 100%;
+  background-color: black;
+  width: 3px;
+  z-index: 2;
+  opacity: 0.1;
+  pointer-events: none;
+}
+#RollContainer #ScoreCanvas {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0px;
+  left: 0px;
+  z-index: 0;
+  height: calc(100% - 25px);
+}
+
+/*# sourceMappingURL=roll.css.map */
